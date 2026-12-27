@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "discmod",
+  "version": "${version}",
+  "name": "Throwing Discs",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.disc.DiscMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
